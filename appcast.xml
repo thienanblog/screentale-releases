@@ -7,6 +7,18 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Updates for ScreenTale</description>
     <language>en</language>
     <item>
+      <title>1.51.0</title>
+      <pubDate>Mon, 30 Nov 2026 07:59:01 GMT</pubDate>
+      <sparkle:version>362</sparkle:version>
+      <sparkle:shortVersionString>1.51.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <link>https://github.com/thienanblog/screentale-releases/releases/tag/v1.51.0</link>
+      <description>&lt;p&gt;ScreenTale 1.51.0 is free. There is nothing to buy and no watermark: every feature, format and resolution is included for everyone.&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;Sign in with a free ScreenTale Web account before your first export. Recording and editing work before you sign in, and the Export button takes you to sign-in when it is needed.&lt;/li&gt;&lt;li&gt;Your sign-in stays active while you use ScreenTale. It is renewed each time you open the app, and asks you to sign in again only after 30 days without use.&lt;/li&gt;&lt;li&gt;Settings &amp;gt; License is now Settings &amp;gt; Account, with Log In and Sign Out only. The Upgrade buttons, the Launch Pass invitation and the purchase screens are gone from Home, the Editor and Settings.&lt;/li&gt;&lt;li&gt;Automatic updates install for everyone, with no license or Launch Pass needed.&lt;/li&gt;&lt;li&gt;Exports no longer carry a watermark, including projects whose edits were saved by an earlier version.&lt;/li&gt;&lt;li&gt;Help now explains signing in before your first export and what your account is used for.&lt;/li&gt;&lt;/ul&gt;
+</description>
+      <enclosure url="https://github.com/thienanblog/screentale-releases/releases/download/v1.51.0/ScreenTale-1.51.0.dmg" length="31896866" type="application/octet-stream" sparkle:edSignature="ZweSvrBFM1yiFJeWFddGT75VuuhKloUz0jzbZ4PAQjar8ax+F5eN0fUgs5rM/dGYil891R59J/96y+ZQWJooAA=="></enclosure>
+    </item>
+    <item>
       <title>1.50.0</title>
       <pubDate>Thu, 26 Nov 2026 09:12:26 GMT</pubDate>
       <sparkle:version>359</sparkle:version>
@@ -722,6 +734,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: K8SXhguvJbyTT2nuVMZ/Kjc0/xJxlMk9E566iafkI48tnk5vAMd/fQ4YheGPgq62A7K7c2flnYrJDnmf5j0FCg==
-length: 93654
+edSignature: x02uuoGuoUBzJv7HS1sKqChF6anXdz72CZRYm3DdXcbTBidgLfL7QVF08F9l6ceQEUd3tRnfbcKGwOEWr7HUDg==
+length: 95474
 -->
