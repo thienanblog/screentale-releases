@@ -7,6 +7,18 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Updates for ScreenTale</description>
     <language>en</language>
     <item>
+      <title>1.52.0</title>
+      <pubDate>Mon, 30 Nov 2026 16:15:35 GMT</pubDate>
+      <sparkle:version>363</sparkle:version>
+      <sparkle:shortVersionString>1.52.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <link>https://github.com/thienanblog/screentale-releases/releases/tag/v1.52.0</link>
+      <description>&lt;p&gt;ScreenTale 1.52.0 adds a Developer section to Settings &amp;gt; About.&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;Settings &amp;gt; About now lists the developer&amp;#x27;s website (geda.vn), YouTube channel and Facebook page. Click Open next to one to visit it in your browser; ScreenTale sends nothing when you do.&lt;/li&gt;&lt;/ul&gt;
+</description>
+      <enclosure url="https://github.com/thienanblog/screentale-releases/releases/download/v1.52.0/ScreenTale-1.52.0.dmg" length="31904710" type="application/octet-stream" sparkle:edSignature="mk08qnkmm81xBXMNI35sp9zV7VrE+w6hEvRG9XG7LExb37jtaUOc4d9bEj5luz2VebQDdP42WiTJBvACCl8bAA=="></enclosure>
+    </item>
+    <item>
       <title>1.51.0</title>
       <pubDate>Mon, 30 Nov 2026 07:59:01 GMT</pubDate>
       <sparkle:version>362</sparkle:version>
@@ -734,6 +746,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: x02uuoGuoUBzJv7HS1sKqChF6anXdz72CZRYm3DdXcbTBidgLfL7QVF08F9l6ceQEUd3tRnfbcKGwOEWr7HUDg==
-length: 95474
+edSignature: BT5T4Cj8BSze9jnBgBd+6qCcqLhbHtTJBEbvlBrmkgTVujZZdcylOEZnERa9kK6GJ34MoFIL5Qv/7sXNWaa9Cw==
+length: 96523
 -->
