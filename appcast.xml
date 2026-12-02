@@ -7,6 +7,18 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Updates for ScreenTale</description>
     <language>en</language>
     <item>
+      <title>1.53.3</title>
+      <pubDate>Wed, 02 Dec 2026 11:56:47 GMT</pubDate>
+      <sparkle:version>367</sparkle:version>
+      <sparkle:shortVersionString>1.53.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <link>https://github.com/thienanblog/screentale-releases/releases/tag/v1.53.3</link>
+      <description>&lt;p&gt;ScreenTale 1.53.3 fixes export glitches, records sound from installed web apps and opens recordings from Finder.&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;Exports no longer show frames out of order. On long or high-resolution exports a frame could appear early or blended with another, so the cursor jumped back and forth or the video ran ahead of the sound.&lt;/li&gt;&lt;li&gt;Window and App recordings of installed web apps (Chrome, Edge, Brave) now capture their sound instead of silence. System audio for Window and App recordings now comes from the whole display, so other apps&amp;#x27; sound on that display is recorded too; ScreenTale&amp;#x27;s own sounds stay out.&lt;/li&gt;&lt;li&gt;Double-clicking a .screentale recording in Finder now opens it in the ScreenTale Editor. A recording that is still in progress or needs recovery shows an alert instead.&lt;/li&gt;&lt;/ul&gt;
+</description>
+      <enclosure url="https://github.com/thienanblog/screentale-releases/releases/download/v1.53.3/ScreenTale-1.53.3.dmg" length="31930117" type="application/octet-stream" sparkle:edSignature="dzhJQfKDF4H6bjCMks/c+N3WbHJZED7FUb0Lw8vl3XeXHrhULPvU/mG7LrN0Tb9ZjhaHO4T4sKg0ev2L6JCMAA=="></enclosure>
+    </item>
+    <item>
       <title>1.52.0</title>
       <pubDate>Mon, 30 Nov 2026 16:15:35 GMT</pubDate>
       <sparkle:version>363</sparkle:version>
@@ -746,6 +758,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: BT5T4Cj8BSze9jnBgBd+6qCcqLhbHtTJBEbvlBrmkgTVujZZdcylOEZnERa9kK6GJ34MoFIL5Qv/7sXNWaa9Cw==
-length: 96523
+edSignature: pWNYEo9KghgsgSPep02Y8sd28bJhfxubTrkOGh5uaXH25vN/q5vRGrjXiEykNwF3+poqmsHbw2TxpjGPfhuOBw==
+length: 98121
 -->

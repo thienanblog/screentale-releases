@@ -1,11 +1,11 @@
 {
-  "version": "1.52.0",
-  "notes": "ScreenTale 1.52.0 adds a Developer section to Settings > About.\n\n- Settings > About now lists the developer's website (geda.vn), YouTube channel and Facebook page. Click Open next to one to visit it in your browser; ScreenTale sends nothing when you do.\n",
-  "pub_date": "2026-11-30T16:15:35Z",
+  "version": "1.53.3",
+  "notes": "ScreenTale 1.53.3 fixes export glitches, records sound from installed web apps and opens recordings from Finder.\n\n- Exports no longer show frames out of order. On long or high-resolution exports a frame could appear early or blended with another, so the cursor jumped back and forth or the video ran ahead of the sound.\n- Window and App recordings of installed web apps (Chrome, Edge, Brave) now capture their sound instead of silence. System audio for Window and App recordings now comes from the whole display, so other apps' sound on that display is recorded too; ScreenTale's own sounds stay out.\n- Double-clicking a .screentale recording in Finder now opens it in the ScreenTale Editor. A recording that is still in progress or needs recovery shows an alert instead.\n",
+  "pub_date": "2026-12-02T11:56:47Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/thienanblog/screentale-releases/releases/download/v1.52.0/ScreenTale-1.52.0.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdEpGQ2xqS1dGaElHOTFQSGRMc3pnV2d4OWpEd0FpQmZXc1pMV256RHpVak9LOUhCV25xUUEreVRrUVV4MDN3d1BWaE5SRnB2Z2Q1NnFiU0Y4dnJwczBjWm9jWld2bmdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDU2MTI0CWZpbGU6U2NyZWVuVGFsZS0xLjUyLjAuYXBwLnRhci5negl2ZXJzaW9uOjEuNTIuMAo4QVE3NFhTckZXSnQ4USs0UUpYOFB4SDhwVTBzK21kZVBLY0NnMlpBSmloelRIeDJFSStmRlo4VFRETGJHZEpPVHVzYUdHc216VFZrZTRqK1gwcE9DQT09Cg=="
+      "url": "https://github.com/thienanblog/screentale-releases/releases/download/v1.53.3/ScreenTale-1.53.3.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdEpGQ2xqS1dGaElicmdNQTlUQjlBMnlIeUJEUHNncS9YaWdScmlEalJsemc0T0FiTGFVb0VwS082aVIxTzRIamcxRjdsK0lxbjZocGd6NTJxalQwK3hCZ2pmck11RXdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjEyOTMwCWZpbGU6U2NyZWVuVGFsZS0xLjUzLjMuYXBwLnRhci5negl2ZXJzaW9uOjEuNTMuMwpvSXFQMnlCL1BYNWJWZm52S0plRzRwWDNlcmJWakIzMXFVYUxweGhrSnpkT1VhVjRYUFQ2NGVyQlZFU3JDM0dlMFBKUDJ4djV2TXB4K2t4N2FFRXpDQT09Cg=="
     }
   }
 }
