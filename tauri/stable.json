@@ -1,11 +1,11 @@
 {
-  "version": "1.53.3",
-  "notes": "ScreenTale 1.53.3 fixes export glitches, records sound from installed web apps and opens recordings from Finder.\n\n- Exports no longer show frames out of order. On long or high-resolution exports a frame could appear early or blended with another, so the cursor jumped back and forth or the video ran ahead of the sound.\n- Window and App recordings of installed web apps (Chrome, Edge, Brave) now capture their sound instead of silence. System audio for Window and App recordings now comes from the whole display, so other apps' sound on that display is recorded too; ScreenTale's own sounds stay out.\n- Double-clicking a .screentale recording in Finder now opens it in the ScreenTale Editor. A recording that is still in progress or needs recovery shows an alert instead.\n",
-  "pub_date": "2026-12-02T11:56:47Z",
+  "version": "1.54.0",
+  "notes": "ScreenTale 1.54.0 brings back the paid lifetime license and fixes silent Editor Preview on some output devices.\n\n- Recording and editing stay free. Video and GIF exports now include a ScreenTale watermark unless your account has an active 30-day Launch Pass or a lifetime license. Audio-only exports have no watermark.\n- Your Launch Pass started when you first signed in to the app. If you signed in to a free version, its 30 days run from that sign-in. A lifetime license covers up to 3 Macs, paid once.\n- Settings > License shows your plan and devices, and the Editor has an Upgrade button. Automatic updates are included with an active Launch Pass or lifetime license.\n- Editor Preview now plays sound on any output device, and names the device when it cannot.\n- Adding a recording with Render the saved edit is an export too: without a Launch Pass or license, the added video keeps the watermark.\n",
+  "pub_date": "2026-12-12T04:23:23Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/thienanblog/screentale-releases/releases/download/v1.53.3/ScreenTale-1.53.3.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdEpGQ2xqS1dGaElicmdNQTlUQjlBMnlIeUJEUHNncS9YaWdScmlEalJsemc0T0FiTGFVb0VwS082aVIxTzRIamcxRjdsK0lxbjZocGd6NTJxalQwK3hCZ2pmck11RXdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjEyOTMwCWZpbGU6U2NyZWVuVGFsZS0xLjUzLjMuYXBwLnRhci5negl2ZXJzaW9uOjEuNTMuMwpvSXFQMnlCL1BYNWJWZm52S0plRzRwWDNlcmJWakIzMXFVYUxweGhrSnpkT1VhVjRYUFQ2NGVyQlZFU3JDM0dlMFBKUDJ4djV2TXB4K2t4N2FFRXpDQT09Cg=="
+      "url": "https://github.com/thienanblog/screentale-releases/releases/download/v1.54.0/ScreenTale-1.54.0.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdEpGQ2xqS1dGaEw1Rll0OHd4dkJmbkpoUEdtWUdtb2g0NUdYcXVwc09IMUJ5a2hlSklPSEJyeUpEejBIMnQrdy9MMEU2OUFYMnlPUGI1bDIwTVZIWHNSaExIM1YyVkFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDQ5NjYwCWZpbGU6U2NyZWVuVGFsZS0xLjU0LjAuYXBwLnRhci5negl2ZXJzaW9uOjEuNTQuMApqUmtGY0pUZjJqUXIvSW1jZHZqNEFFWWsyVlFZcGxURVh6Ylc1R203d1NMK1dZMXZHQ3lydDA5LzJnZ0ZqeTM5REd2L1VRbWJGUGRRR3VxVDBZcDFCUT09Cg=="
     }
   }
 }

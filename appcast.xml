@@ -7,6 +7,18 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Updates for ScreenTale</description>
     <language>en</language>
     <item>
+      <title>1.54.0</title>
+      <pubDate>Sat, 12 Dec 2026 04:23:23 GMT</pubDate>
+      <sparkle:version>370</sparkle:version>
+      <sparkle:shortVersionString>1.54.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <link>https://github.com/thienanblog/screentale-releases/releases/tag/v1.54.0</link>
+      <description>&lt;p&gt;ScreenTale 1.54.0 brings back the paid lifetime license and fixes silent Editor Preview on some output devices.&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;Recording and editing stay free. Video and GIF exports now include a ScreenTale watermark unless your account has an active 30-day Launch Pass or a lifetime license. Audio-only exports have no watermark.&lt;/li&gt;&lt;li&gt;Your Launch Pass started when you first signed in to the app. If you signed in to a free version, its 30 days run from that sign-in. A lifetime license covers up to 3 Macs, paid once.&lt;/li&gt;&lt;li&gt;Settings &amp;gt; License shows your plan and devices, and the Editor has an Upgrade button. Automatic updates are included with an active Launch Pass or lifetime license.&lt;/li&gt;&lt;li&gt;Editor Preview now plays sound on any output device, and names the device when it cannot.&lt;/li&gt;&lt;li&gt;Adding a recording with Render the saved edit is an export too: without a Launch Pass or license, the added video keeps the watermark.&lt;/li&gt;&lt;/ul&gt;
+</description>
+      <enclosure url="https://github.com/thienanblog/screentale-releases/releases/download/v1.54.0/ScreenTale-1.54.0.dmg" length="31950225" type="application/octet-stream" sparkle:edSignature="LyFo0SW1VEzNIYHkGegn4694JIciugTnZMsBHcXA3OkVr99IEbevVx4QyVXhPzMZiK0BDNGf44zithl2VKGrBw=="></enclosure>
+    </item>
+    <item>
       <title>1.53.3</title>
       <pubDate>Wed, 02 Dec 2026 11:56:47 GMT</pubDate>
       <sparkle:version>367</sparkle:version>
@@ -758,6 +770,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: pWNYEo9KghgsgSPep02Y8sd28bJhfxubTrkOGh5uaXH25vN/q5vRGrjXiEykNwF3+poqmsHbw2TxpjGPfhuOBw==
-length: 98121
+edSignature: ym7VUiJCF389BGI/qJVk+TyxbVWWcQ8mafbNG1EJHyb5H3axWIjoMUAwHGItGBUcNvofhhg6E0SxiVOPiwDnAg==
+length: 99873
 -->
