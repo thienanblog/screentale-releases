@@ -7,6 +7,18 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Updates for ScreenTale</description>
     <language>en</language>
     <item>
+      <title>1.57.0</title>
+      <pubDate>Sat, 12 Dec 2026 12:58:35 GMT</pubDate>
+      <sparkle:version>374</sparkle:version>
+      <sparkle:shortVersionString>1.57.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <link>https://github.com/thienanblog/screentale-releases/releases/tag/v1.57.0</link>
+      <description>&lt;p&gt;ScreenTale 1.57.0 adds Screenshots with a quick Photo Editor, and the app is now available in Vietnamese.&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;Take a Screenshot with Shift-Command-6, the menu bar item, the Record menu or the Library. Pick a display, a window or an area. The Screenshot is kept in your Library, and a floating card lets you copy it, save it, edit it or drag it into another app.&lt;/li&gt;&lt;li&gt;The Photo Editor brings the Editor&amp;#x27;s annotation, privacy, background, framing and crop tools to still images, plus a freehand pen and outlined rectangles and ellipses. Edits save automatically, and Undo and Reset to Original are always available. Export PNG or JPEG at 1x or 2x, or copy a PNG. Image exports follow the same watermark rule as video exports.&lt;/li&gt;&lt;li&gt;Saved Screenshots and exported images go straight to the ScreenTale folder in Pictures, and an existing file is never replaced. Use Save As… for a one-off location, or choose another folder in Settings &amp;gt; General &amp;gt; Image folder.&lt;/li&gt;&lt;li&gt;ScreenTale follows your macOS language in English or Vietnamese. To choose one yourself, open Settings &amp;gt; General &amp;gt; App language, pick English or Tiếng Việt, then click Relaunch ScreenTale.&lt;/li&gt;&lt;/ul&gt;
+</description>
+      <enclosure url="https://github.com/thienanblog/screentale-releases/releases/download/v1.57.0/ScreenTale-1.57.0.dmg" length="32401664" type="application/octet-stream" sparkle:edSignature="0ghhF53Mc5zw6sKJxNH7o8ghmO/3iDuITHw/acjjpXBI5ouLqy7m0lZPebalc6Fyw3IRheDgjYiN8AlcDYjKCQ=="></enclosure>
+    </item>
+    <item>
       <title>1.54.0</title>
       <pubDate>Sat, 12 Dec 2026 04:23:23 GMT</pubDate>
       <sparkle:version>370</sparkle:version>
@@ -770,6 +782,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: ym7VUiJCF389BGI/qJVk+TyxbVWWcQ8mafbNG1EJHyb5H3axWIjoMUAwHGItGBUcNvofhhg6E0SxiVOPiwDnAg==
-length: 99873
+edSignature: kPTPOu8ykLh6/oZPJq6ggmbjNND2a9ru2nrJEo1NUI8yoCts/nusul0nx0kB3KNU+14bAMzuKr2ELiWbZbXPCQ==
+length: 101883
 -->
