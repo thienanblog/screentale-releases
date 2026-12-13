@@ -7,6 +7,18 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Updates for ScreenTale</description>
     <language>en</language>
     <item>
+      <title>1.61.1</title>
+      <pubDate>Sun, 13 Dec 2026 07:18:59 GMT</pubDate>
+      <sparkle:version>384</sparkle:version>
+      <sparkle:shortVersionString>1.61.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <link>https://github.com/thienanblog/screentale-releases/releases/tag/v1.61.1</link>
+      <description>&lt;p&gt;ScreenTale 1.61.1 fixes faults found since 1.57.0 and changes which versions can sign in.&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;Signing in to your ScreenTale account now needs version 1.61.1 or newer. If an older version asks you to sign in, install this update first. You may need to sign in once more after updating. Your projects, lifetime license and Launch Pass dates stay as they are.&lt;/li&gt;&lt;li&gt;Relaunching ScreenTale from Settings no longer makes the next launch report an unexpected termination.&lt;/li&gt;&lt;li&gt;Opening an older project from Finder now offers the upgrade, as the Library does.&lt;/li&gt;&lt;li&gt;A damaged project file can no longer make ScreenTale quit.&lt;/li&gt;&lt;/ul&gt;
+</description>
+      <enclosure url="https://github.com/thienanblog/screentale-releases/releases/download/v1.61.1/ScreenTale-1.61.1.dmg" length="32557569" type="application/octet-stream" sparkle:edSignature="WEXCTilVEQBaK1S1K1OZGxNZbn5jtt0LuzqqacEReN10y8CKY18Caaa6Pk0fc6NnGJzIoUQxOwmS4Fna6H5BAw=="></enclosure>
+    </item>
+    <item>
       <title>1.57.0</title>
       <pubDate>Sat, 12 Dec 2026 12:58:35 GMT</pubDate>
       <sparkle:version>374</sparkle:version>
@@ -782,6 +794,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: kPTPOu8ykLh6/oZPJq6ggmbjNND2a9ru2nrJEo1NUI8yoCts/nusul0nx0kB3KNU+14bAMzuKr2ELiWbZbXPCQ==
-length: 101883
+edSignature: ETaBiKo/aaipONtmmKWSWmbhHHQtMgDWH9gm/Rw48SCVORsZa1lnR9QMWzF0UWqYj3ZR80dMYIFpcWbDvT7PAQ==
+length: 103315
 -->
