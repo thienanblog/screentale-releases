@@ -7,6 +7,18 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Updates for ScreenTale</description>
     <language>en</language>
     <item>
+      <title>1.70.0</title>
+      <pubDate>Mon, 14 Dec 2026 12:01:33 GMT</pubDate>
+      <sparkle:version>407</sparkle:version>
+      <sparkle:shortVersionString>1.70.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <link>https://github.com/thienanblog/screentale-releases/releases/tag/v1.70.0</link>
+      <description>&lt;p&gt;ScreenTale 1.70.0 lets you choose which AI agent corrects your subtitles, and no longer loses a long recognition that stops.&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;Choose who corrects your subtitles: Claude, Codex, Antigravity or your own API key. ScreenTale lists the programs it finds on your Mac and uses the account you signed in to there. Change it in the Subtitles panel or in Settings &amp;gt; AI &amp;gt; Subtitle Correction.&lt;/li&gt;&lt;li&gt;If you have more than one of these programs, choose one before your next correction. ScreenTale never switches to another one by itself.&lt;/li&gt;&lt;li&gt;Choose Off if you do not want an agent. Creating subtitles, the Word list and Save SRT stay.&lt;/li&gt;&lt;li&gt;ScreenTale still asks before every correction and sends only the subtitle text and the topic, never video or sound. The question names the receiver and says what that program adds by itself: Codex also sends your own AGENTS.md instructions, and Antigravity adds the current time and keeps a record of the text on your Mac.&lt;/li&gt;&lt;li&gt;Keep what was heard when a recognition stops. After an error or Cancel Recognition you get a draft of the finished part, and can use it or choose Continue Recognition to go on from there. With an external provider, finished parts are not sent again.&lt;/li&gt;&lt;li&gt;Closing the Editor no longer loses that work. ScreenTale keeps it until you use it, discard it or quit the app. If you change the sound in the meantime, recognition starts again from the beginning.&lt;/li&gt;&lt;/ul&gt;
+</description>
+      <enclosure url="https://github.com/thienanblog/screentale-releases/releases/download/v1.70.0/ScreenTale-1.70.0.dmg" length="32960476" type="application/octet-stream" sparkle:edSignature="AJijSHCsPQ7/gGKEafvATLBwRFYp3fS561b0ELGM/ZPb6PB/11f1DCoR9/EwBwVM6VrX+uFOJcjJYiGwon32Ag=="></enclosure>
+    </item>
+    <item>
       <title>1.69.0</title>
       <pubDate>Mon, 14 Dec 2026 08:21:58 GMT</pubDate>
       <sparkle:version>405</sparkle:version>
@@ -806,6 +818,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: Um4fiE6ATpc/D/CUX+2tNNfWSw8CHQTHlVxOMihLtqa9Oqqrh65KPRcngC7+qDqJWBptCcE7UhYSfQ9R/8ykDg==
-length: 106078
+edSignature: oXizM1/HGUINsrtfqaTj2rfHFKtCaf3KUqvpd08o3PWyJwV6TGV+9Lz/iAKVv8ZcHXphZlIgcmmWB5pSZwP1Cg==
+length: 108349
 -->
