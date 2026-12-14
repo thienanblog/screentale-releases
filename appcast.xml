@@ -7,6 +7,18 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Updates for ScreenTale</description>
     <language>en</language>
     <item>
+      <title>1.69.0</title>
+      <pubDate>Mon, 14 Dec 2026 08:21:58 GMT</pubDate>
+      <sparkle:version>405</sparkle:version>
+      <sparkle:shortVersionString>1.69.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <link>https://github.com/thienanblog/screentale-releases/releases/tag/v1.69.0</link>
+      <description>&lt;p&gt;ScreenTale 1.69.0 fixes preview and export for videos with many subtitles, and lets you correct subtitles by topic.&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;Projects with more than about 100 to 150 subtitles could not be previewed or exported. They now work. A project holds up to 5,000 subtitles, enough for more than two hours of speech.&lt;/li&gt;&lt;li&gt;You stay signed in after a Launch Pass ends. Before, ScreenTale asked you to sign in again about 30 days later, even if you opened it every day.&lt;/li&gt;&lt;li&gt;Correct misheard names and technical words. In the Subtitles panel, describe the topic and choose Correct with Agent. It uses Claude on your computer or your own API key, and you review every change before it is applied. ScreenTale asks first, then sends only the subtitle text and the topic, never video or sound.&lt;/li&gt;&lt;li&gt;Keep a Word list of wrong and right spellings. It works on your Mac and sends nothing.&lt;/li&gt;&lt;li&gt;Create or correct subtitles for one clip, with its own topic if you need one.&lt;/li&gt;&lt;li&gt;Subtitles made from a separate voice clip now follow that clip when you move it, trim it or change its speed. Create them again for older projects.&lt;/li&gt;&lt;li&gt;If a microphone or System Audio drops out while recording, ScreenTale reconnects it and keeps the rest of the track. The project tells you how many seconds are silent. Default never picks a virtual camera.&lt;/li&gt;&lt;li&gt;A microphone connected to one side of a stereo audio interface is now heard in both ears. Change this in Audio &amp;gt; Microphone in Both Ears.&lt;/li&gt;&lt;li&gt;Save dialogs suggest a name that is not in use, new recordings carry their start time in the name, and saving an image never replaces a file you did not agree to replace.&lt;/li&gt;&lt;li&gt;AI Editor can find the Claude sign-in on your Mac again.&lt;/li&gt;&lt;li&gt;License fixes: signing out always takes effect, and a change to your account no longer removes a license you activated with its own key.&lt;/li&gt;&lt;/ul&gt;
+</description>
+      <enclosure url="https://github.com/thienanblog/screentale-releases/releases/download/v1.69.0/ScreenTale-1.69.0.dmg" length="32860813" type="application/octet-stream" sparkle:edSignature="1gzKvvrWQy43BYq/7wzWW6q/cd3wEd/OsmURAOEQ+2MByl5p6OkeDe3DfS/G5AMnTdBjCTqjbysCq8nuyDsVAQ=="></enclosure>
+    </item>
+    <item>
       <title>1.61.1</title>
       <pubDate>Sun, 13 Dec 2026 07:18:59 GMT</pubDate>
       <sparkle:version>384</sparkle:version>
@@ -794,6 +806,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: ETaBiKo/aaipONtmmKWSWmbhHHQtMgDWH9gm/Rw48SCVORsZa1lnR9QMWzF0UWqYj3ZR80dMYIFpcWbDvT7PAQ==
-length: 103315
+edSignature: Um4fiE6ATpc/D/CUX+2tNNfWSw8CHQTHlVxOMihLtqa9Oqqrh65KPRcngC7+qDqJWBptCcE7UhYSfQ9R/8ykDg==
+length: 106078
 -->
