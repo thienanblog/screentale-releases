@@ -7,6 +7,18 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Updates for ScreenTale</description>
     <language>en</language>
     <item>
+      <title>1.75.0</title>
+      <pubDate>Tue, 15 Dec 2026 04:05:22 GMT</pubDate>
+      <sparkle:version>414</sparkle:version>
+      <sparkle:shortVersionString>1.75.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <link>https://github.com/thienanblog/screentale-releases/releases/tag/v1.75.0</link>
+      <description>&lt;p&gt;ScreenTale 1.75.0 is the first public version for Windows 11, and brings updates to everyone who has the app.&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;ScreenTale is now available for Windows 11 (64-bit Intel and AMD PCs). Record your screen, a window or an area, edit with Zooms, subtitles, AI Editor and Screenshots, and export on your PC. Your account and license work on both systems, and your 3 devices are shared between them.&lt;/li&gt;&lt;li&gt;Download ScreenTale-Setup-1.75.0.exe to install it on Windows. The file is not signed yet, so Windows may show &amp;quot;Windows protected your PC&amp;quot;: choose More info, then Run anyway. If Smart App Control is turned on, Windows does not let this version run.&lt;/li&gt;&lt;li&gt;Updates no longer need a license or a Launch Pass. Everyone can check for, download and install a new version in ScreenTale &amp;gt; Check for Updates.&lt;/li&gt;&lt;li&gt;ScreenTale now looks for a new version once a day unless you turned this off, and waits until you finish recording before it tells you. Nothing is downloaded or installed until you choose to. Change this in Settings &amp;gt; About.&lt;/li&gt;&lt;li&gt;If you use ScreenTale without a license and have version 1.74 or earlier, download 1.75.0 once from the website. Later versions then arrive in the app.&lt;/li&gt;&lt;/ul&gt;
+</description>
+      <enclosure url="https://github.com/thienanblog/screentale-releases/releases/download/v1.75.0/ScreenTale-1.75.0.dmg" length="32996770" type="application/octet-stream" sparkle:edSignature="T1T8gQFrxYqJEmehiq1eIJ/ueEbSPsWx+ydFCx/MsWnst6+BOKWKutAEFemzdF4sI3LHEhFXqJksMpX22YfCAA=="></enclosure>
+    </item>
+    <item>
       <title>1.70.0</title>
       <pubDate>Mon, 14 Dec 2026 12:01:33 GMT</pubDate>
       <sparkle:version>407</sparkle:version>
@@ -818,6 +830,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: oXizM1/HGUINsrtfqaTj2rfHFKtCaf3KUqvpd08o3PWyJwV6TGV+9Lz/iAKVv8ZcHXphZlIgcmmWB5pSZwP1Cg==
-length: 108349
+edSignature: n8rK641Ck6yjDiheW8dR13SyBXwqdC5qnVBir+4fOZX2zEFve9aib9QKMZchGYroSXvuYlyBF3LWecmt7jiTBQ==
+length: 110398
 -->
