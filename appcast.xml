@@ -7,6 +7,18 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Updates for ScreenTale</description>
     <language>en</language>
     <item>
+      <title>1.78.1</title>
+      <pubDate>Wed, 16 Dec 2026 15:59:46 GMT</pubDate>
+      <sparkle:version>423</sparkle:version>
+      <sparkle:shortVersionString>1.78.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <link>https://github.com/thienanblog/screentale-releases/releases/tag/v1.78.1</link>
+      <description>&lt;p&gt;ScreenTale 1.78.1 lets coding agents work with your recordings and fixes Export on some Windows PCs.&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;Agent Access: turn it on in Settings &amp;gt; AI &amp;gt; Agent Access, and a coding agent such as Claude Code or Codex can use the `screentale` command to look through your Library, read a project and see still frames of it, edit it through its Editor (each change is one Undo step), apply an AI Editor plan, create subtitles with a downloaded speech model, import a voice-over and export through the Export Queue with the same watermark and sign-in rules as your own exports. The same card installs the command and a ScreenTale skill for the agent. Agent Access is off until you turn it on, the tray shows when an agent is connected, and turning it off stops agents at once.&lt;/li&gt;&lt;li&gt;On Windows, Export stopped right after it started and showed Cancelled on PCs whose graphics driver can write HEVC video but which cannot play it. Those PCs now export H.264, which plays there. Install &amp;quot;HEVC Video Extensions&amp;quot; from Microsoft Store to export HEVC.&lt;/li&gt;&lt;li&gt;An export that fails now shows Failed instead of Cancelled.&lt;/li&gt;&lt;li&gt;Keyboard recording is shown as optional everywhere: it stays off until you turn on Record keystrokes in the recording bar, and on a Mac ScreenTale asks for Input Monitoring only then.&lt;/li&gt;&lt;/ul&gt;
+</description>
+      <enclosure url="https://github.com/thienanblog/screentale-releases/releases/download/v1.78.1/ScreenTale-1.78.1.dmg" length="33734335" type="application/octet-stream" sparkle:edSignature="AqbPoMCcW6Zt8FvEGBidQo58YuQonedNIjuikep2y+g0ElkByekQ98Dom7xiWdetLtiJuelqh/mt0v67xC/PBQ=="></enclosure>
+    </item>
+    <item>
       <title>1.75.3</title>
       <pubDate>Wed, 16 Dec 2026 11:26:05 GMT</pubDate>
       <sparkle:version>420</sparkle:version>
@@ -854,6 +866,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: Ka++sWIBGgByoPNnzzQSKpANKmG0sQaGrObiW3LPrK/0w256AsW04l4pZEUAFuQ5Bp3Pi7QJMKi8djkrfhoLDQ==
-length: 112636
+edSignature: Hemg8lg13zeHl23GmxY88expvUlmvZmiJBKyzWmFpSPIyNnpz0UxdudP2M+lzuwZRJ7MqxLdrsK3zsNl391UAw==
+length: 114774
 -->
