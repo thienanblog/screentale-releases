@@ -1,15 +1,15 @@
 {
-  "version": "1.78.1",
-  "notes": "ScreenTale 1.78.1 lets coding agents work with your recordings and fixes Export on some Windows PCs.\n\n- Agent Access: turn it on in Settings > AI > Agent Access, and a coding agent such as Claude Code or Codex can use the `screentale` command to look through your Library, read a project and see still frames of it, edit it through its Editor (each change is one Undo step), apply an AI Editor plan, create subtitles with a downloaded speech model, import a voice-over and export through the Export Queue with the same watermark and sign-in rules as your own exports. The same card installs the command and a ScreenTale skill for the agent. Agent Access is off until you turn it on, the tray shows when an agent is connected, and turning it off stops agents at once.\n- On Windows, Export stopped right after it started and showed Cancelled on PCs whose graphics driver can write HEVC video but which cannot play it. Those PCs now export H.264, which plays there. Install \"HEVC Video Extensions\" from Microsoft Store to export HEVC.\n- An export that fails now shows Failed instead of Cancelled.\n- Keyboard recording is shown as optional everywhere: it stays off until you turn on Record keystrokes in the recording bar, and on a Mac ScreenTale asks for Input Monitoring only then.\n",
-  "pub_date": "2026-12-16T15:59:46Z",
+  "version": "1.78.2",
+  "notes": "ScreenTale 1.78.2 fixes Export on Windows PCs whose graphics encoder stopped partway through.\n\n- On some Windows PCs, Export stopped after about ten seconds and showed Failed, because the graphics card's video encoder stopped accepting frames. ScreenTale now checks the encoder before the first export. If the encoder stalls, ScreenTale asks it to encode with lower latency, and if that does not help either, it exports with the video encoder built into Windows. That is slower, but the file gets written.\n- Nothing changes on a Mac in this version.\n",
+  "pub_date": "2026-12-16T16:55:37Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/thienanblog/screentale-releases/releases/download/v1.78.1/ScreenTale-1.78.1.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdEpGQ2xqS1dGaEpkUUJRZTFHSkwwMzJWUFNycUNjV1ZZaGRRVGNJc096UlBKVTFEMGFFcjRja2tVVHNkSVQ5RDJEeVgvVjdSQzh2am1waWpPYjlpNzFFOUR2K1IzcGc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDM3NTM4CWZpbGU6U2NyZWVuVGFsZS0xLjc4LjEuYXBwLnRhci5negl2ZXJzaW9uOjEuNzguMQpTMWxFeTNONXRmSzJ2T2RycW9xWW13UnA2c3VCTStCVjVHUEFDTkFtNGxyTzV4M0g2bXFHSS9HM3MvRHVuaWkzK0hmSjVMbWlnMFpzOEtlUVhhbTFBQT09Cg=="
+      "url": "https://github.com/thienanblog/screentale-releases/releases/download/v1.78.2/ScreenTale-1.78.2.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdEpGQ2xqS1dGaEkrUlphakJPNFhacFdnLzBPaFBJZCs2R2ltSFk5RW83RFpadkw1N21TWFdCQWtkT1FxWmNiT3BNREJ5RU1nTE5OT0wzNlhlNzY4ay9XRmI0ejlvOWcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDQwODA4CWZpbGU6U2NyZWVuVGFsZS0xLjc4LjIuYXBwLnRhci5negl2ZXJzaW9uOjEuNzguMgovYjcvQjVPWjdOcXZ2Rm5Hc0JWZGlML1FxdzRFRCtVV0ZOejdQWmRlcC9pMTk1bVBZVnRyRTc3NVlra3d1R0o3bHk0WUg3eVhzTURmQUtLd3F2VDZEdz09Cg=="
     },
     "windows-x86_64": {
-      "url": "https://github.com/thienanblog/screentale-releases/releases/download/v1.78.1/ScreenTale-Setup-1.78.1.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdEpGQ2xqS1dGaEF4SUtBaXJucXlhVFpLMlp4WElWdlkwWlNYUWdkdjF5OU4ydXNYem1uaTdTMWVjSkRmOUxjMU9mc1Jld1d6TGNhcXc2RFk2OWV1MnpVR3RFWmtNL0FNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDM3NTM4CWZpbGU6U2NyZWVuVGFsZS1TZXR1cC0xLjc4LjEuZXhlCXZlcnNpb246MS43OC4xCklMUjA3dXlQQStrWVR5eXNCd0pXTEJMMGs3NmZTREF5RzFYVENuTExlQWxERm4zQTI2WXR4VVpqRnRtYW5QOCtOL2RZblNreGtpTGFGNTE5Z2V5bENBPT0K"
+      "url": "https://github.com/thienanblog/screentale-releases/releases/download/v1.78.2/ScreenTale-Setup-1.78.2.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdEpGQ2xqS1dGaEpUVEFKV2F2UDNtZ1FHUUZpSVZ1M0NXeWRYQmZZdFRHc2JGN1RpT0JaMFJYR2paNndHbEQxYkdoeXhqb1BpaGtweXJMM0VKcktzM1pZckZSRkRlVVEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDQwODA4CWZpbGU6U2NyZWVuVGFsZS1TZXR1cC0xLjc4LjIuZXhlCXZlcnNpb246MS43OC4yCjJmTVFsRURabFB2NTl3dkVyU1NOREVFWWtWSFZXVFhndGg3dDVTbGNpTy9ReEZ0OW84YUk5bjhrM2diRmJZRDVTSzN5MDNIOFdqNkRneC9Tc0RyVkNnPT0K"
     }
   }
 }

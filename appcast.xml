@@ -7,6 +7,18 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Updates for ScreenTale</description>
     <language>en</language>
     <item>
+      <title>1.78.2</title>
+      <pubDate>Wed, 16 Dec 2026 16:55:37 GMT</pubDate>
+      <sparkle:version>424</sparkle:version>
+      <sparkle:shortVersionString>1.78.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <link>https://github.com/thienanblog/screentale-releases/releases/tag/v1.78.2</link>
+      <description>&lt;p&gt;ScreenTale 1.78.2 fixes Export on Windows PCs whose graphics encoder stopped partway through.&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;On some Windows PCs, Export stopped after about ten seconds and showed Failed, because the graphics card&amp;#x27;s video encoder stopped accepting frames. ScreenTale now checks the encoder before the first export. If the encoder stalls, ScreenTale asks it to encode with lower latency, and if that does not help either, it exports with the video encoder built into Windows. That is slower, but the file gets written.&lt;/li&gt;&lt;li&gt;Nothing changes on a Mac in this version.&lt;/li&gt;&lt;/ul&gt;
+</description>
+      <enclosure url="https://github.com/thienanblog/screentale-releases/releases/download/v1.78.2/ScreenTale-1.78.2.dmg" length="33734393" type="application/octet-stream" sparkle:edSignature="maB+XrnpxZn2gVYyWjc2s5GSR85AUADD65naAS0EV07v8F/tVPpD5SXg6YqUBR8yoFv3Ego8GIeAHZQi+pZEDg=="></enclosure>
+    </item>
+    <item>
       <title>1.78.1</title>
       <pubDate>Wed, 16 Dec 2026 15:59:46 GMT</pubDate>
       <sparkle:version>423</sparkle:version>
@@ -866,6 +878,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: Hemg8lg13zeHl23GmxY88expvUlmvZmiJBKyzWmFpSPIyNnpz0UxdudP2M+lzuwZRJ7MqxLdrsK3zsNl391UAw==
-length: 114774
+edSignature: NxUg4xrZ9DcCeYvmLbj1qqBRGIqM5dpzczLUtZ5G5sgDOapOAzj6a50CpmJCSnI3AMcSkkA8CphDj7RwtQF3DQ==
+length: 116123
 -->
