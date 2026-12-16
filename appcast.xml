@@ -7,6 +7,18 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Updates for ScreenTale</description>
     <language>en</language>
     <item>
+      <title>1.78.3</title>
+      <pubDate>Wed, 16 Dec 2026 18:41:16 GMT</pubDate>
+      <sparkle:version>425</sparkle:version>
+      <sparkle:shortVersionString>1.78.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <link>https://github.com/thienanblog/screentale-releases/releases/tag/v1.78.3</link>
+      <description>&lt;p&gt;ScreenTale 1.78.3 helps us find the cause when an export or a recording goes wrong.&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;When an export or a recording fails, ScreenTale now opens Diagnostics right away with Review Report, instead of waiting until the next time you open the app. You see exactly what the report contains, and nothing is sent until you choose Send Report. Diagnostics opens by itself at most once every ten minutes.&lt;/li&gt;&lt;li&gt;Reports from a failed export now say what kind of error stopped it, such as a video encoder that stalled or a full disk.&lt;/li&gt;&lt;li&gt;Recordings now note how long the video encoder took to start for each five-second part and how many frames were dropped, in the local log and in the diagnostic report. These numbers help us find why some recordings stutter. They contain nothing from your screen.&lt;/li&gt;&lt;/ul&gt;
+</description>
+      <enclosure url="https://github.com/thienanblog/screentale-releases/releases/download/v1.78.3/ScreenTale-1.78.3.dmg" length="33737955" type="application/octet-stream" sparkle:edSignature="Brgf4cjH5YLgS2W3g+MdlwEVDLRHGapdK7L9ErvvG2vceM8jpxKO/MhLsiKnJkOgm0JoXdCNx7JDd124fIdkBg=="></enclosure>
+    </item>
+    <item>
       <title>1.78.2</title>
       <pubDate>Wed, 16 Dec 2026 16:55:37 GMT</pubDate>
       <sparkle:version>424</sparkle:version>
@@ -878,6 +890,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: NxUg4xrZ9DcCeYvmLbj1qqBRGIqM5dpzczLUtZ5G5sgDOapOAzj6a50CpmJCSnI3AMcSkkA8CphDj7RwtQF3DQ==
-length: 116123
+edSignature: tz7f0Hvq3wQT6DfPhEzhR1vGsHwWK2fDlFaR9NIY5ICNrmagn1otGe/yFAg5t1RmElAj/aG5fBm+71Pvc9FIDw==
+length: 117716
 -->

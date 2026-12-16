@@ -1,15 +1,15 @@
 {
-  "version": "1.78.2",
-  "notes": "ScreenTale 1.78.2 fixes Export on Windows PCs whose graphics encoder stopped partway through.\n\n- On some Windows PCs, Export stopped after about ten seconds and showed Failed, because the graphics card's video encoder stopped accepting frames. ScreenTale now checks the encoder before the first export. If the encoder stalls, ScreenTale asks it to encode with lower latency, and if that does not help either, it exports with the video encoder built into Windows. That is slower, but the file gets written.\n- Nothing changes on a Mac in this version.\n",
-  "pub_date": "2026-12-16T16:55:37Z",
+  "version": "1.78.3",
+  "notes": "ScreenTale 1.78.3 helps us find the cause when an export or a recording goes wrong.\n\n- When an export or a recording fails, ScreenTale now opens Diagnostics right away with Review Report, instead of waiting until the next time you open the app. You see exactly what the report contains, and nothing is sent until you choose Send Report. Diagnostics opens by itself at most once every ten minutes.\n- Reports from a failed export now say what kind of error stopped it, such as a video encoder that stalled or a full disk.\n- Recordings now note how long the video encoder took to start for each five-second part and how many frames were dropped, in the local log and in the diagnostic report. These numbers help us find why some recordings stutter. They contain nothing from your screen.\n",
+  "pub_date": "2026-12-16T18:41:16Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/thienanblog/screentale-releases/releases/download/v1.78.2/ScreenTale-1.78.2.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdEpGQ2xqS1dGaEkrUlphakJPNFhacFdnLzBPaFBJZCs2R2ltSFk5RW83RFpadkw1N21TWFdCQWtkT1FxWmNiT3BNREJ5RU1nTE5OT0wzNlhlNzY4ay9XRmI0ejlvOWcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDQwODA4CWZpbGU6U2NyZWVuVGFsZS0xLjc4LjIuYXBwLnRhci5negl2ZXJzaW9uOjEuNzguMgovYjcvQjVPWjdOcXZ2Rm5Hc0JWZGlML1FxdzRFRCtVV0ZOejdQWmRlcC9pMTk1bVBZVnRyRTc3NVlra3d1R0o3bHk0WUg3eVhzTURmQUtLd3F2VDZEdz09Cg=="
+      "url": "https://github.com/thienanblog/screentale-releases/releases/download/v1.78.3/ScreenTale-1.78.3.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdEpGQ2xqS1dGaEpCMEgrMFM5R2lhbUpvM1VtOFc4V2ZUM2pXNjVKYzFsOWJveHpOR3F6NWV3dGx3eFlMNkJRT2FnVmI0cSswUmNYUU5CQ05MbnVVSlB6RWFubW9pUlFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDQ3MjQ4CWZpbGU6U2NyZWVuVGFsZS0xLjc4LjMuYXBwLnRhci5negl2ZXJzaW9uOjEuNzguMwozbHFlVHJuVytBaUI1VzNwMmUrR1gvV1QvT2VSamVyZXlNT2hYUm9EeFJZUGZpZ3FKa0JBN0s4VHFGLzlBcWtiUjFOMWRka2cxdythNEIyVEdwbTNBZz09Cg=="
     },
     "windows-x86_64": {
-      "url": "https://github.com/thienanblog/screentale-releases/releases/download/v1.78.2/ScreenTale-Setup-1.78.2.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdEpGQ2xqS1dGaEpUVEFKV2F2UDNtZ1FHUUZpSVZ1M0NXeWRYQmZZdFRHc2JGN1RpT0JaMFJYR2paNndHbEQxYkdoeXhqb1BpaGtweXJMM0VKcktzM1pZckZSRkRlVVEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDQwODA4CWZpbGU6U2NyZWVuVGFsZS1TZXR1cC0xLjc4LjIuZXhlCXZlcnNpb246MS43OC4yCjJmTVFsRURabFB2NTl3dkVyU1NOREVFWWtWSFZXVFhndGg3dDVTbGNpTy9ReEZ0OW84YUk5bjhrM2diRmJZRDVTSzN5MDNIOFdqNkRneC9Tc0RyVkNnPT0K"
+      "url": "https://github.com/thienanblog/screentale-releases/releases/download/v1.78.3/ScreenTale-Setup-1.78.3.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdEpGQ2xqS1dGaEVuenNSL3JQRm5nMFM1VXRudU5ad09YY1ZRR2pMOEp6aXdLWVdJWWYzb1VEQThZUkwyR0FZcWIyS1dlZHMrdEc0U1BzSlc3UFFhOGplQ0V6ZGdGUUFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDQ3MjQ5CWZpbGU6U2NyZWVuVGFsZS1TZXR1cC0xLjc4LjMuZXhlCXZlcnNpb246MS43OC4zClBlTCtDNTVPNitNMWVncExJYVdYczhsaVhxZTVYL2JhLzlEaUpBcm1wT3hHdHpHZDRRSlpuR1ZiUlNTTlpFcXJNbW82dGRpbzNIRlJaYXpLbGRTZUNnPT0K"
     }
   }
 }
