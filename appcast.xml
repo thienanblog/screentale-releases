@@ -7,6 +7,18 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Updates for ScreenTale</description>
     <language>en</language>
     <item>
+      <title>1.75.3</title>
+      <pubDate>Wed, 16 Dec 2026 11:26:05 GMT</pubDate>
+      <sparkle:version>420</sparkle:version>
+      <sparkle:shortVersionString>1.75.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <link>https://github.com/thienanblog/screentale-releases/releases/tag/v1.75.3</link>
+      <description>&lt;p&gt;ScreenTale 1.75.3 fixes creating subtitles on macOS 15 and macOS 26.&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;On a Mac with macOS 15 or macOS 26, Create Subtitles with a downloaded Whisper model could not start. It now works on every supported macOS version.&lt;/li&gt;&lt;li&gt;Nothing changes on Windows in this version.&lt;/li&gt;&lt;/ul&gt;
+</description>
+      <enclosure url="https://github.com/thienanblog/screentale-releases/releases/download/v1.75.3/ScreenTale-1.75.3.dmg" length="32998253" type="application/octet-stream" sparkle:edSignature="9mjGbAS34PyxKHqaq4RLHtC6SvXIERwTRsxzUeq2RBalBFKny7luf7/QPK2GHtuollarUyZRvsL0PvZF0xCQBg=="></enclosure>
+    </item>
+    <item>
       <title>1.75.1</title>
       <pubDate>Wed, 16 Dec 2026 04:59:10 GMT</pubDate>
       <sparkle:version>415</sparkle:version>
@@ -842,6 +854,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: w1K0pQuYgzD7KXYReM8VbtFHekaHSUv9rbSgQyvi8h0fysocURzAdXRelDpLcn07/yJr6JHvdrvCMyDlo1ixDg==
-length: 111579
+edSignature: Ka++sWIBGgByoPNnzzQSKpANKmG0sQaGrObiW3LPrK/0w256AsW04l4pZEUAFuQ5Bp3Pi7QJMKi8djkrfhoLDQ==
+length: 112636
 -->

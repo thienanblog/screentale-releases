@@ -1,15 +1,15 @@
 {
-  "version": "1.75.1",
-  "notes": "ScreenTale 1.75.1 lets you make the Library sidebar wider.\n\n- Drag the right edge of the Library sidebar in the Editor to make it wider or narrower. At its widest, the All, Recordings and Screenshots filter shows its full labels. The next Editor window opens with the width you chose last.\n- When a label in the Editor is too long for its button, point at the button to see the whole label.\n",
-  "pub_date": "2026-12-16T04:59:10Z",
+  "version": "1.75.3",
+  "notes": "ScreenTale 1.75.3 fixes creating subtitles on macOS 15 and macOS 26.\n\n- On a Mac with macOS 15 or macOS 26, Create Subtitles with a downloaded Whisper model could not start. It now works on every supported macOS version.\n- Nothing changes on Windows in this version.\n",
+  "pub_date": "2026-12-16T11:26:05Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/thienanblog/screentale-releases/releases/download/v1.75.1/ScreenTale-1.75.1.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdEpGQ2xqS1dGaFBhb0FEYmxlZWZFa01BdzNmNEYzdjZXbi9xdkIveHcxazhYVWE2eDRkV09mOVpxRzFUR3lpc21MWGdjTDRMNFp2bGI0THgvcW5pNG5vSlp1aVRpTEFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Mzk3ODYxCWZpbGU6U2NyZWVuVGFsZS0xLjc1LjEuYXBwLnRhci5negl2ZXJzaW9uOjEuNzUuMQpaU2xBQjQ2UTNCa3NlSmxDblN3ZmFkRUxmZkdoNzQvZGRuYzk4S2ZHSnhZdEh5ME1CMHNyTndRY1JmcUYxMGhLcHVpT0Y0QW0yMGNMZENGWTVFNTdBZz09Cg=="
+      "url": "https://github.com/thienanblog/screentale-releases/releases/download/v1.75.3/ScreenTale-1.75.3.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdEpGQ2xqS1dGaE9TZjJ5OXJ2YmR6VkdMY2t2Ykxhc1ZFWVRKdUFyVU5POHJFY0g1NUZpTzM2TUlKV1VWa2pCVXJJZjRrdmtld3BKTlFWeVBsa1BvMDBuSHR3L2U2Y1FVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDIxMzUyCWZpbGU6U2NyZWVuVGFsZS0xLjc1LjMuYXBwLnRhci5negl2ZXJzaW9uOjEuNzUuMwpuRHg5S2NqR0x0OVdUQWdXZTdnSS80QzFIUXV0YTBvNDMwM0tmamJTa1BZcytNY2F6d0IzWlNpaWNoeHZpeEFabWlWNFI1Vk85QjRlR2xaaXpOYlJBZz09Cg=="
     },
     "windows-x86_64": {
-      "url": "https://github.com/thienanblog/screentale-releases/releases/download/v1.75.1/ScreenTale-Setup-1.75.1.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdEpGQ2xqS1dGaENPWGs5amRFb0l1d3h0S2lQaEtvOGRzdmpvekk0WEZaZHNFR1dGRkIwbWZOWDB5K3Q3RTVST0o1UmU3S3NwOWlyM0F0bGt3Nkl5aW1ic2wvTkFtN2dzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Mzk3ODYyCWZpbGU6U2NyZWVuVGFsZS1TZXR1cC0xLjc1LjEuZXhlCXZlcnNpb246MS43NS4xClNtdW1BRHArRUpCYm5mMGgwSDJkWWg2akxVazJWc0plVUI5NCt2dnNzQnZWR0hYdEVDTGxUeUptQ0kwOTkyL2krczNyRzF1cGhScGV0b1VsSnNuNkNRPT0K"
+      "url": "https://github.com/thienanblog/screentale-releases/releases/download/v1.75.3/ScreenTale-Setup-1.75.3.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdEpGQ2xqS1dGaFBlTWFYYU9hVHh1UitudXVRODBYMktvTmMybkxnWHVad1FmdldvalV5dkhHVXBxM3gwejA1bkc3S0kzSVd2aWZ6a21ON3JadVk0d09BTTlhR2FuYUE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDIxMzUyCWZpbGU6U2NyZWVuVGFsZS1TZXR1cC0xLjc1LjMuZXhlCXZlcnNpb246MS43NS4zClVJdXErYTBpZnFHOEk3eis5amVWRkZNUFVjQ0hiL2t4a09yemFGMUpNemZERklOMnZWQ3EwcVdkMC9lcGNsTUFGTkpFOFF1RlQvemZLdkNLNVdrakFnPT0K"
     }
   }
 }
