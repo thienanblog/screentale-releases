@@ -7,6 +7,18 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Updates for ScreenTale</description>
     <language>en</language>
     <item>
+      <title>1.79.0</title>
+      <pubDate>Wed, 16 Dec 2026 23:45:00 GMT</pubDate>
+      <sparkle:version>426</sparkle:version>
+      <sparkle:shortVersionString>1.79.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <link>https://github.com/thienanblog/screentale-releases/releases/tag/v1.79.0</link>
+      <description>&lt;p&gt;ScreenTale 1.79.0 lets you choose to share failure reports automatically.&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;The Welcome screen now asks once whether ScreenTale may send its diagnostic report for you when something fails or the app quits unexpectedly. Nothing is chosen for you: pick Share automatically or Don&amp;#x27;t share. You can change it any time in Settings → General → Diagnostics → Send reports automatically.&lt;/li&gt;&lt;li&gt;With automatic sharing on and while you are signed in, the report is sent in the background with exactly the contents Review Report shows: app and system versions, step names, outcomes and number codes, never your recordings, file names, typed text or device names. Settings shows when the last report was sent. When you are signed out, or the send fails, Diagnostics offers the report as before.&lt;/li&gt;&lt;li&gt;With it off, nothing changes: nothing is sent unless you choose Send Report.&lt;/li&gt;&lt;/ul&gt;
+</description>
+      <enclosure url="https://github.com/thienanblog/screentale-releases/releases/download/v1.79.0/ScreenTale-1.79.0.dmg" length="33755116" type="application/octet-stream" sparkle:edSignature="Wfz5oW1NNkbqVxluFAU9cr2cbVXUQ9KM+rLywz1doD44Qs/7j38bnooWM6HTTUB2hrnbNk62J/lRv3k5ois9Aw=="></enclosure>
+    </item>
+    <item>
       <title>1.78.3</title>
       <pubDate>Wed, 16 Dec 2026 18:41:16 GMT</pubDate>
       <sparkle:version>425</sparkle:version>
@@ -890,6 +902,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: tz7f0Hvq3wQT6DfPhEzhR1vGsHwWK2fDlFaR9NIY5ICNrmagn1otGe/yFAg5t1RmElAj/aG5fBm+71Pvc9FIDw==
-length: 117716
+edSignature: bJBgz1KY9OupK4zHKGabdjpcUv8O5RbVqqSZBY2Kds0h6+JpoOyf72fXC9nYsXsOo9Fp5yU43RIEXOR/CgnyCg==
+length: 119398
 -->

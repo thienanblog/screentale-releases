@@ -1,15 +1,15 @@
 {
-  "version": "1.78.3",
-  "notes": "ScreenTale 1.78.3 helps us find the cause when an export or a recording goes wrong.\n\n- When an export or a recording fails, ScreenTale now opens Diagnostics right away with Review Report, instead of waiting until the next time you open the app. You see exactly what the report contains, and nothing is sent until you choose Send Report. Diagnostics opens by itself at most once every ten minutes.\n- Reports from a failed export now say what kind of error stopped it, such as a video encoder that stalled or a full disk.\n- Recordings now note how long the video encoder took to start for each five-second part and how many frames were dropped, in the local log and in the diagnostic report. These numbers help us find why some recordings stutter. They contain nothing from your screen.\n",
-  "pub_date": "2026-12-16T18:41:16Z",
+  "version": "1.79.0",
+  "notes": "ScreenTale 1.79.0 lets you choose to share failure reports automatically.\n\n- The Welcome screen now asks once whether ScreenTale may send its diagnostic report for you when something fails or the app quits unexpectedly. Nothing is chosen for you: pick Share automatically or Don't share. You can change it any time in Settings → General → Diagnostics → Send reports automatically.\n- With automatic sharing on and while you are signed in, the report is sent in the background with exactly the contents Review Report shows: app and system versions, step names, outcomes and number codes, never your recordings, file names, typed text or device names. Settings shows when the last report was sent. When you are signed out, or the send fails, Diagnostics offers the report as before.\n- With it off, nothing changes: nothing is sent unless you choose Send Report.\n",
+  "pub_date": "2026-12-16T23:45:00Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/thienanblog/screentale-releases/releases/download/v1.78.3/ScreenTale-1.78.3.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdEpGQ2xqS1dGaEpCMEgrMFM5R2lhbUpvM1VtOFc4V2ZUM2pXNjVKYzFsOWJveHpOR3F6NWV3dGx3eFlMNkJRT2FnVmI0cSswUmNYUU5CQ05MbnVVSlB6RWFubW9pUlFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDQ3MjQ4CWZpbGU6U2NyZWVuVGFsZS0xLjc4LjMuYXBwLnRhci5negl2ZXJzaW9uOjEuNzguMwozbHFlVHJuVytBaUI1VzNwMmUrR1gvV1QvT2VSamVyZXlNT2hYUm9EeFJZUGZpZ3FKa0JBN0s4VHFGLzlBcWtiUjFOMWRka2cxdythNEIyVEdwbTNBZz09Cg=="
+      "url": "https://github.com/thienanblog/screentale-releases/releases/download/v1.79.0/ScreenTale-1.79.0.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdEpGQ2xqS1dGaExBTkVDTENFRU02cUVsZDJGVE9xczJjSVNRTGovaGlSWHBoeXo0L2F6eVFJTmdOK25vem1GeUNRUmcvdU4vMGJMNXRtS2JjakNmWThMK2NKdFhsckFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDY0OTc3CWZpbGU6U2NyZWVuVGFsZS0xLjc5LjAuYXBwLnRhci5negl2ZXJzaW9uOjEuNzkuMAo3eGJoSzVqUWVQV3I4RlhkbzMvejhJTEtKVDR2VG00dE52elRBTkxGekdSMFFoelUzRElzODhkamM1VW84cGtmOVpJWW1Cbm9ienNVbnlqUUVyZDNEQT09Cg=="
     },
     "windows-x86_64": {
-      "url": "https://github.com/thienanblog/screentale-releases/releases/download/v1.78.3/ScreenTale-Setup-1.78.3.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdEpGQ2xqS1dGaEVuenNSL3JQRm5nMFM1VXRudU5ad09YY1ZRR2pMOEp6aXdLWVdJWWYzb1VEQThZUkwyR0FZcWIyS1dlZHMrdEc0U1BzSlc3UFFhOGplQ0V6ZGdGUUFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDQ3MjQ5CWZpbGU6U2NyZWVuVGFsZS1TZXR1cC0xLjc4LjMuZXhlCXZlcnNpb246MS43OC4zClBlTCtDNTVPNitNMWVncExJYVdYczhsaVhxZTVYL2JhLzlEaUpBcm1wT3hHdHpHZDRRSlpuR1ZiUlNTTlpFcXJNbW82dGRpbzNIRlJaYXpLbGRTZUNnPT0K"
+      "url": "https://github.com/thienanblog/screentale-releases/releases/download/v1.79.0/ScreenTale-Setup-1.79.0.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdEpGQ2xqS1dGaEJucWNWdVBacUF0SkgzTlpDbVV2S2NqQ3lpTEQwNXhJN3ppN1NZZmwzZnJJWkRrZ1EvQTByWm9ZZEh6VmZnVlNva2djbEdSTEQ2WlRMaWFiL2wwVlFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDY0OTc3CWZpbGU6U2NyZWVuVGFsZS1TZXR1cC0xLjc5LjAuZXhlCXZlcnNpb246MS43OS4wCndPaGZPQXJCZEJrTDNmRnVxc1pvZVVYMkZxSVBwKys3S0FXNWFSVzJ1NkZ6ODNvWWtzTFhVZHFtL0hPcllYVGpkYkpvUjlqZVNkV1BEcElKdWQvZ0RRPT0K"
     }
   }
 }
