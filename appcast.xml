@@ -7,6 +7,18 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Updates for ScreenTale</description>
     <language>en</language>
     <item>
+      <title>1.75.1</title>
+      <pubDate>Wed, 16 Dec 2026 04:59:10 GMT</pubDate>
+      <sparkle:version>415</sparkle:version>
+      <sparkle:shortVersionString>1.75.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <link>https://github.com/thienanblog/screentale-releases/releases/tag/v1.75.1</link>
+      <description>&lt;p&gt;ScreenTale 1.75.1 lets you make the Library sidebar wider.&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;Drag the right edge of the Library sidebar in the Editor to make it wider or narrower. At its widest, the All, Recordings and Screenshots filter shows its full labels. The next Editor window opens with the width you chose last.&lt;/li&gt;&lt;li&gt;When a label in the Editor is too long for its button, point at the button to see the whole label.&lt;/li&gt;&lt;/ul&gt;
+</description>
+      <enclosure url="https://github.com/thienanblog/screentale-releases/releases/download/v1.75.1/ScreenTale-1.75.1.dmg" length="32997084" type="application/octet-stream" sparkle:edSignature="UtziVyFGIAy5E5i/QnSyupsG7hiF688ijH0AWwxihNHfpQ3ovg6Zqqi77JHKzkrIFhYQNKRX1Q+i7uB9Utq7CA=="></enclosure>
+    </item>
+    <item>
       <title>1.75.0</title>
       <pubDate>Tue, 15 Dec 2026 04:05:22 GMT</pubDate>
       <sparkle:version>414</sparkle:version>
@@ -830,6 +842,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: n8rK641Ck6yjDiheW8dR13SyBXwqdC5qnVBir+4fOZX2zEFve9aib9QKMZchGYroSXvuYlyBF3LWecmt7jiTBQ==
-length: 110398
+edSignature: w1K0pQuYgzD7KXYReM8VbtFHekaHSUv9rbSgQyvi8h0fysocURzAdXRelDpLcn07/yJr6JHvdrvCMyDlo1ixDg==
+length: 111579
 -->

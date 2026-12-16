@@ -1,15 +1,15 @@
 {
-  "version": "1.75.0",
-  "notes": "ScreenTale 1.75.0 is the first public version for Windows 11, and brings updates to everyone who has the app.\n\n- ScreenTale is now available for Windows 11 (64-bit Intel and AMD PCs). Record your screen, a window or an area, edit with Zooms, subtitles, AI Editor and Screenshots, and export on your PC. Your account and license work on both systems, and your 3 devices are shared between them.\n- Download ScreenTale-Setup-1.75.0.exe to install it on Windows. The file is not signed yet, so Windows may show \"Windows protected your PC\": choose More info, then Run anyway. If Smart App Control is turned on, Windows does not let this version run.\n- Updates no longer need a license or a Launch Pass. Everyone can check for, download and install a new version in ScreenTale > Check for Updates.\n- ScreenTale now looks for a new version once a day unless you turned this off, and waits until you finish recording before it tells you. Nothing is downloaded or installed until you choose to. Change this in Settings > About.\n- If you use ScreenTale without a license and have version 1.74 or earlier, download 1.75.0 once from the website. Later versions then arrive in the app.\n",
-  "pub_date": "2026-12-15T04:05:22Z",
+  "version": "1.75.1",
+  "notes": "ScreenTale 1.75.1 lets you make the Library sidebar wider.\n\n- Drag the right edge of the Library sidebar in the Editor to make it wider or narrower. At its widest, the All, Recordings and Screenshots filter shows its full labels. The next Editor window opens with the width you chose last.\n- When a label in the Editor is too long for its button, point at the button to see the whole label.\n",
+  "pub_date": "2026-12-16T04:59:10Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/thienanblog/screentale-releases/releases/download/v1.75.0/ScreenTale-1.75.0.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdEpGQ2xqS1dGaE93SmpiQmNQVGo4RitTd2V5QUhqQUtyVDI5T21tR0ZMbkIvbk9zYVo3NmZpRGVMbk9mLzhXeEQvYVVsV1hnNS9scEtqdE1XSkFBcStRMW9PamRUaGdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzA4MTA5CWZpbGU6U2NyZWVuVGFsZS0xLjc1LjAuYXBwLnRhci5negl2ZXJzaW9uOjEuNzUuMApRMUpIbGVVYXlOUmVNSllaWjlhdGl3L1JzRlkwS1lHYVpDQld2Q0dQYko4N1dkN3NhbjdIZU8rSExKaVFvS3N3QkNIZGREOWFEWmdXelR0dFU5eWVBQT09Cg=="
+      "url": "https://github.com/thienanblog/screentale-releases/releases/download/v1.75.1/ScreenTale-1.75.1.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdEpGQ2xqS1dGaFBhb0FEYmxlZWZFa01BdzNmNEYzdjZXbi9xdkIveHcxazhYVWE2eDRkV09mOVpxRzFUR3lpc21MWGdjTDRMNFp2bGI0THgvcW5pNG5vSlp1aVRpTEFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Mzk3ODYxCWZpbGU6U2NyZWVuVGFsZS0xLjc1LjEuYXBwLnRhci5negl2ZXJzaW9uOjEuNzUuMQpaU2xBQjQ2UTNCa3NlSmxDblN3ZmFkRUxmZkdoNzQvZGRuYzk4S2ZHSnhZdEh5ME1CMHNyTndRY1JmcUYxMGhLcHVpT0Y0QW0yMGNMZENGWTVFNTdBZz09Cg=="
     },
     "windows-x86_64": {
-      "url": "https://github.com/thienanblog/screentale-releases/releases/download/v1.75.0/ScreenTale-Setup-1.75.0.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdEpGQ2xqS1dGaERiWER0dk9LaUloQVRnV2FLaStUSC9PU2FYdUowd0Eva1hBWmkzaWtSYnVET3E4N2JWSTFSMHB0YUIxNjR4bFY5NG5takFwdnFGSGVycVMzUVZ3cGdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzA4MTA5CWZpbGU6U2NyZWVuVGFsZS1TZXR1cC0xLjc1LjAuZXhlCXZlcnNpb246MS43NS4wClZBWWJoeFFvRVM0dEJpY0NZUU9JdGpxTUV5dDdOak5TS1NRMENXTzVOcHAwZnhXcDJQSERHNlFUUzhYODh0Z3RWRXV4WHJNcXBLRzlMSWJuaTloaEF3PT0K"
+      "url": "https://github.com/thienanblog/screentale-releases/releases/download/v1.75.1/ScreenTale-Setup-1.75.1.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdEpGQ2xqS1dGaENPWGs5amRFb0l1d3h0S2lQaEtvOGRzdmpvekk0WEZaZHNFR1dGRkIwbWZOWDB5K3Q3RTVST0o1UmU3S3NwOWlyM0F0bGt3Nkl5aW1ic2wvTkFtN2dzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Mzk3ODYyCWZpbGU6U2NyZWVuVGFsZS1TZXR1cC0xLjc1LjEuZXhlCXZlcnNpb246MS43NS4xClNtdW1BRHArRUpCYm5mMGgwSDJkWWg2akxVazJWc0plVUI5NCt2dnNzQnZWR0hYdEVDTGxUeUptQ0kwOTkyL2krczNyRzF1cGhScGV0b1VsSnNuNkNRPT0K"
     }
   }
 }
