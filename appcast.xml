@@ -7,6 +7,18 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Updates for ScreenTale</description>
     <language>en</language>
     <item>
+      <title>1.80.1</title>
+      <pubDate>Sat, 19 Dec 2026 16:04:42 GMT</pubDate>
+      <sparkle:version>433</sparkle:version>
+      <sparkle:shortVersionString>1.80.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <link>https://github.com/thienanblog/screentale-releases/releases/tag/v1.80.1</link>
+      <description>&lt;p&gt;ScreenTale 1.80.1 makes Cancel and Start Over dependable when another app is using a recording&amp;#x27;s files.&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;On Windows, Cancel and Start Over could fail to move the take to the Recycle Bin when an antivirus scan, the search indexer, a sync app or an Explorer preview was reading one of its files at that moment. The bar then looked as if the take had been discarded, but it stayed in the Library. ScreenTale now tries again for a few seconds, which covers these short moments.&lt;/li&gt;&lt;li&gt;If the take still cannot be moved, the recording bar now says so: &amp;quot;Kept in Library&amp;quot; appears under the Library button, which opens the Library, and its tooltip explains why. Start Over then does not begin a new take until you press Record.&lt;/li&gt;&lt;li&gt;On Windows, a recording location on a drive without a Recycle Bin, such as a USB stick or a network share, is reported right away, with a hint to choose a recording location on another drive.&lt;/li&gt;&lt;li&gt;Other recording problems, such as a recording that ended unexpectedly, now show &amp;quot;Needs attention&amp;quot; on the recording bar instead of only inside the readiness panel.&lt;/li&gt;&lt;/ul&gt;
+</description>
+      <enclosure url="https://github.com/thienanblog/screentale-releases/releases/download/v1.80.1/ScreenTale-1.80.1.dmg" length="33811008" type="application/octet-stream" sparkle:edSignature="hznTodCP9Q4hyP63DZDRt5HpeqSJmDyKPUcuXSiHH4zTFVcGYSGky1wZ6V0TUdwaGP/MFhRaf6DJEaEkJpmtDA=="></enclosure>
+    </item>
+    <item>
       <title>1.80.0</title>
       <pubDate>Sat, 19 Dec 2026 15:25:43 GMT</pubDate>
       <sparkle:version>431</sparkle:version>
@@ -926,6 +938,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: kws0kOQtMKn5aEgjJZEaWk/tsqLbizk8wVLrcS3J8qP5jckiNt/nAgLSMfVbJx8tLNTlgH6VrRQuMELQUIWSBQ==
-length: 123622
+edSignature: K0XLM/6umn3lfO/MdivKTzajT9eBpVgahhyy9tBtjua/+QkQf0gEcQgHqUxE3dEQYb6aSMTFOfrYAB3y2LjaCA==
+length: 125569
 -->
