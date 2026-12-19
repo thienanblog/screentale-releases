@@ -7,6 +7,18 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Updates for ScreenTale</description>
     <language>en</language>
     <item>
+      <title>1.79.3</title>
+      <pubDate>Sat, 19 Dec 2026 13:20:22 GMT</pubDate>
+      <sparkle:version>429</sparkle:version>
+      <sparkle:shortVersionString>1.79.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <link>https://github.com/thienanblog/screentale-releases/releases/tag/v1.79.3</link>
+      <description>&lt;p&gt;ScreenTale 1.79.3 fixes recordings on Windows that opened with an empty Preview.&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;On some Windows PCs, a recording longer than about a minute opened with a black Preview that said &amp;quot;Preview unavailable&amp;quot;, no pictures on the timeline, and an export that failed. The graphics card&amp;#x27;s video encoder saved the end of each five-second part a fraction of a second too long, and ScreenTale refused to join the parts. ScreenTale now joins them as recorded. Your existing recordings were never damaged: they open, play and export again after the update.&lt;/li&gt;&lt;li&gt;If a recording&amp;#x27;s video really cannot be read, Preview now says so and asks you to reopen ScreenTale and send the report it offers, instead of asking you to restore the source. That report now also notes why Preview stopped, as a number, never anything from your recording.&lt;/li&gt;&lt;li&gt;When you speed up a Camera on its own, it now keeps exactly the speed you chose. Before, speeding up the screen afterwards multiplied the two speeds, so a Camera at 4× could end up at 16×.&lt;/li&gt;&lt;li&gt;In Preview, a part played faster than 32× is silent, as it already was in the exported video, instead of turning off Preview sound for the whole project.&lt;/li&gt;&lt;li&gt;About → Website now opens screentale.cc.&lt;/li&gt;&lt;/ul&gt;
+</description>
+      <enclosure url="https://github.com/thienanblog/screentale-releases/releases/download/v1.79.3/ScreenTale-1.79.3.dmg" length="33769573" type="application/octet-stream" sparkle:edSignature="/0YzRSOC7R+WfQjyxalotlsNJNjV7PEn+mm9gpXpCxn0Bol6oYGrZAdhnsON/CjbYy2fBB03F1brI55oxIJdBA=="></enclosure>
+    </item>
+    <item>
       <title>1.79.0</title>
       <pubDate>Wed, 16 Dec 2026 23:45:00 GMT</pubDate>
       <sparkle:version>426</sparkle:version>
@@ -902,6 +914,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: bJBgz1KY9OupK4zHKGabdjpcUv8O5RbVqqSZBY2Kds0h6+JpoOyf72fXC9nYsXsOo9Fp5yU43RIEXOR/CgnyCg==
-length: 119398
+edSignature: LH+BE9n8NgSQel5MdNBwU/GlZOnK/7b1f2sXLj2Bu8wkZV/gOVYx7+HvNjKPDVwQwDPNa66fvT8eLZtDrAzzCg==
+length: 121492
 -->
