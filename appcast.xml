@@ -7,6 +7,18 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Updates for ScreenTale</description>
     <language>en</language>
     <item>
+      <title>1.80.0</title>
+      <pubDate>Sat, 19 Dec 2026 15:25:43 GMT</pubDate>
+      <sparkle:version>431</sparkle:version>
+      <sparkle:shortVersionString>1.80.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <link>https://github.com/thienanblog/screentale-releases/releases/tag/v1.80.0</link>
+      <description>&lt;p&gt;ScreenTale 1.80.0 keeps a recording usable when part of it cannot be read.&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;A recording used to refuse to open, play or export when a single file in it was missing or damaged, for example after a crash, a full disk or a file removed by another app. ScreenTale now shows and exports everything that can still be read. A missing or damaged part of the screen shows as an empty frame for exactly its own length, so everything after it stays in place. A damaged microphone or system sound file is silent from the damaged point on, while the other sound keeps playing in time.&lt;/li&gt;&lt;li&gt;Preview now says what could not be read, by track and recording time, for example &amp;quot;Screen 0:50–0:55 (file missing), Microphone 0:00–2:51&amp;quot;. Retry reads the files again, so a file you restored plays without reopening the project. A finished export says when it contains such gaps.&lt;/li&gt;&lt;li&gt;A missing Camera or imported video no longer stops the whole project from opening; only that layer is empty.&lt;/li&gt;&lt;li&gt;Damaged cursor, click or keystroke data no longer blocks a recording; the unreadable lines are left out.&lt;/li&gt;&lt;li&gt;Timeline thumbnails and the waveform still appear when one part of a recording is missing.&lt;/li&gt;&lt;li&gt;ScreenTale never changes or deletes your original recording files to do this.&lt;/li&gt;&lt;/ul&gt;
+</description>
+      <enclosure url="https://github.com/thienanblog/screentale-releases/releases/download/v1.80.0/ScreenTale-1.80.0.dmg" length="33809171" type="application/octet-stream" sparkle:edSignature="S9H0mZDGC9gSQdJG2OP0RoGR3kh7zIP0v64qFwPP0UnF+g1MP5qEHsmdDXvKpAyqaH5tyAWfe/TBEp6f2cUrDw=="></enclosure>
+    </item>
+    <item>
       <title>1.79.3</title>
       <pubDate>Sat, 19 Dec 2026 13:20:22 GMT</pubDate>
       <sparkle:version>429</sparkle:version>
@@ -914,6 +926,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: LH+BE9n8NgSQel5MdNBwU/GlZOnK/7b1f2sXLj2Bu8wkZV/gOVYx7+HvNjKPDVwQwDPNa66fvT8eLZtDrAzzCg==
-length: 121492
+edSignature: kws0kOQtMKn5aEgjJZEaWk/tsqLbizk8wVLrcS3J8qP5jckiNt/nAgLSMfVbJx8tLNTlgH6VrRQuMELQUIWSBQ==
+length: 123622
 -->
