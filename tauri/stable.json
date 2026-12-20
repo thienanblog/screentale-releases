@@ -1,15 +1,15 @@
 {
-  "version": "1.80.2",
-  "notes": "ScreenTale 1.80.2 keeps the Export window steady and makes the Zoom settings easier to scan.\n\n- The Export window and the Export Queue now keep one size. Switching between Video and Audio Only, or a queue that grows, finishes or is cleared, no longer makes the window jump, so the Output choice and the Export button stay where you clicked. Longer content scrolls inside the window.\n- In the Zoom settings, Zoom centre now sits right below Framing, so Fixed and Follow the cursor are next to the frame they change.\n- Choosing Fixed on a zoom that follows the cursor now keeps the frame you are looking at instead of jumping back to an older centre. This replaces the separate \"Use current frame as Fixed\" button, and it works the same from a zoom block's right-click menu. While the video plays, or when a recording has no usable pointer positions, Fixed uses the zoom's saved centre.\n- Longer explanations in the Zoom settings, such as what Steady zone does and how automatic zoom works, now sit behind an info icon next to the section title instead of between the controls.\n",
-  "pub_date": "2026-12-20T07:50:26Z",
+  "version": "1.82.0",
+  "notes": "ScreenTale 1.82.0 adds many new backgrounds and cursor styles, and lets you keep your favourite colours and gradients.\n\n- Eight new built-in backgrounds join the Image gallery. The gallery shows four rows and scrolls, so Your images stays in view below it.\n- Seven new cursor styles: Origami, Frost, Lava, Jade, Prism, Pulse and Shimmer. Each one draws every pointer shape, including the hand, text cursor and resize arrows. Prism, Pulse and Shimmer are animated. The cursor gallery scrolls to show them all.\n- The Colour and Gradient backgrounds now open with galleries like the Image tab: 18 ready-made colours and 16 gradients.\n- Your colours and Your gradients: choose Save this colour or Save this gradient to keep the one you made and use it again in any project on this computer. Each saved tile has a Remove button.\n",
+  "pub_date": "2026-12-20T09:40:22Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/thienanblog/screentale-releases/releases/download/v1.80.2/ScreenTale-1.80.2.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdEpGQ2xqS1dGaEg2d0FKU2JVbXJhQ29lQkE4M2MzOTFLT0ZJT3BpcmF4Q2ZxQVFBYzZjb1dpYXNjMkJOb3lUWkRLNEVpTGFrQ1h1ODdPOTBWQ1VyM1RQRTRGMU90YUFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzUzNzcwCWZpbGU6U2NyZWVuVGFsZS0xLjgwLjIuYXBwLnRhci5negl2ZXJzaW9uOjEuODAuMgo1M1hBM0psRWMwRmdGRXRwd1cvclRPYUJHNTlGVkVGb3JxRUlCdmlCWXhCdnl4Nit1MVRleFNsUWNNV3didzhBTFBLb2RRTE1pREIxanNUcjdOei9BZz09Cg=="
+      "url": "https://github.com/thienanblog/screentale-releases/releases/download/v1.82.0/ScreenTale-1.82.0.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdEpGQ2xqS1dGaE5KVGoxVUdNR3lHWlZKN1lxUUJCY1ZyU2E0VXA3aitDOExqVWVsREdxcTJSSXh4dlpmOHRYR1ptVTB6YnRUUW5oc3dmWVU2a1RYdE1pTWdOUDVaRWdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzYwNDQwCWZpbGU6U2NyZWVuVGFsZS0xLjgyLjAuYXBwLnRhci5negl2ZXJzaW9uOjEuODIuMApQM1FQRExvdWJkMXBycmJDQnM1YjRyYzdXYk9TK01ENVBxckdGczZTSGVzeXA0UUlSWTVqdGhMSnN3ck1vRlRhOVEwdVZ1YnpuVHpQSm1VbzF6YTBCUT09Cg=="
     },
     "windows-x86_64": {
-      "url": "https://github.com/thienanblog/screentale-releases/releases/download/v1.80.2/ScreenTale-Setup-1.80.2.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdEpGQ2xqS1dGaEE2M0xrbThrQXA1Uk91V2FWeW9XNFVSSXp0eEhrdHJSTWFjdWIvOGZodXh2V0EwMXNTd0pZQUxVR2xkWnp4TTU5dEFUL0RNVTl4OXpIL0pDUTh1eVEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzUzNzcxCWZpbGU6U2NyZWVuVGFsZS1TZXR1cC0xLjgwLjIuZXhlCXZlcnNpb246MS44MC4yCnc3TnBWMTM2VUdGdmo3WHlTdWxIK0pucUhvcWlYTzdwMHZOTmNoMGwyeHk5ajRuWS9zd1R0N0R2UjBtZklRQ25uZzBodHJkY2hIYmFSRnN2NGMwaEJnPT0K"
+      "url": "https://github.com/thienanblog/screentale-releases/releases/download/v1.82.0/ScreenTale-Setup-1.82.0.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdEpGQ2xqS1dGaEJGWlVLbWdjVXBNcytGU1dGZFduMUFVMzc2eFZ3cFc0bzJSTWZkSmNKVEtXdWI2Y3BHTXI3RWVxVzZlY1FsWmJmVkxaeDBRYnlrY3g1dS9mV0dYU0FvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzYwNDQwCWZpbGU6U2NyZWVuVGFsZS1TZXR1cC0xLjgyLjAuZXhlCXZlcnNpb246MS44Mi4wCmVXWEh4VTJWNmZzRXhlbXdGQ0UvbU1pU1R0bUNiaGsreXkzc3NWcG55SWJJQUdNOVNsOE91dzdOMkVCTHpiWXd3U2lOTldMM1YrSC90SXF3d0dRY0FRPT0K"
     }
   }
 }

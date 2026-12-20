@@ -7,6 +7,18 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Updates for ScreenTale</description>
     <language>en</language>
     <item>
+      <title>1.82.0</title>
+      <pubDate>Sun, 20 Dec 2026 09:40:22 GMT</pubDate>
+      <sparkle:version>438</sparkle:version>
+      <sparkle:shortVersionString>1.82.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <link>https://github.com/thienanblog/screentale-releases/releases/tag/v1.82.0</link>
+      <description>&lt;p&gt;ScreenTale 1.82.0 adds many new backgrounds and cursor styles, and lets you keep your favourite colours and gradients.&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;Eight new built-in backgrounds join the Image gallery. The gallery shows four rows and scrolls, so Your images stays in view below it.&lt;/li&gt;&lt;li&gt;Seven new cursor styles: Origami, Frost, Lava, Jade, Prism, Pulse and Shimmer. Each one draws every pointer shape, including the hand, text cursor and resize arrows. Prism, Pulse and Shimmer are animated. The cursor gallery scrolls to show them all.&lt;/li&gt;&lt;li&gt;The Colour and Gradient backgrounds now open with galleries like the Image tab: 18 ready-made colours and 16 gradients.&lt;/li&gt;&lt;li&gt;Your colours and Your gradients: choose Save this colour or Save this gradient to keep the one you made and use it again in any project on this computer. Each saved tile has a Remove button.&lt;/li&gt;&lt;/ul&gt;
+</description>
+      <enclosure url="https://github.com/thienanblog/screentale-releases/releases/download/v1.82.0/ScreenTale-1.82.0.dmg" length="43721321" type="application/octet-stream" sparkle:edSignature="xz7jXcetg4dpoVNxWC+oVRNQJHGViDqIo7GWsZNGSea+zUjpOFbwj8N522sJg1xvLtju2LgWT/x8FiZ08bo9BQ=="></enclosure>
+    </item>
+    <item>
       <title>1.80.2</title>
       <pubDate>Sun, 20 Dec 2026 07:50:26 GMT</pubDate>
       <sparkle:version>435</sparkle:version>
@@ -950,6 +962,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: +yVQq6Nsl8d/NU8FENXSxTAN5AGPY8TibrnSLvVzMYKboxSI9exM1gbLzGhPGJUxzf9kGjNcWv+fnIislNBMAg==
-length: 127507
+edSignature: 4SwvhaOWEcojNZEtpmgrdsq5WgxAKEmbAa7RA7nb9zYf/XsY1jCbfSFlbvdvy9KlJ/bw/7IoCIbRl2/SlsvLAQ==
+length: 129157
 -->
