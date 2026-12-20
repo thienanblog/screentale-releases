@@ -7,6 +7,18 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Updates for ScreenTale</description>
     <language>en</language>
     <item>
+      <title>1.80.2</title>
+      <pubDate>Sun, 20 Dec 2026 07:50:26 GMT</pubDate>
+      <sparkle:version>435</sparkle:version>
+      <sparkle:shortVersionString>1.80.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <link>https://github.com/thienanblog/screentale-releases/releases/tag/v1.80.2</link>
+      <description>&lt;p&gt;ScreenTale 1.80.2 keeps the Export window steady and makes the Zoom settings easier to scan.&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;The Export window and the Export Queue now keep one size. Switching between Video and Audio Only, or a queue that grows, finishes or is cleared, no longer makes the window jump, so the Output choice and the Export button stay where you clicked. Longer content scrolls inside the window.&lt;/li&gt;&lt;li&gt;In the Zoom settings, Zoom centre now sits right below Framing, so Fixed and Follow the cursor are next to the frame they change.&lt;/li&gt;&lt;li&gt;Choosing Fixed on a zoom that follows the cursor now keeps the frame you are looking at instead of jumping back to an older centre. This replaces the separate &amp;quot;Use current frame as Fixed&amp;quot; button, and it works the same from a zoom block&amp;#x27;s right-click menu. While the video plays, or when a recording has no usable pointer positions, Fixed uses the zoom&amp;#x27;s saved centre.&lt;/li&gt;&lt;li&gt;Longer explanations in the Zoom settings, such as what Steady zone does and how automatic zoom works, now sit behind an info icon next to the section title instead of between the controls.&lt;/li&gt;&lt;/ul&gt;
+</description>
+      <enclosure url="https://github.com/thienanblog/screentale-releases/releases/download/v1.80.2/ScreenTale-1.80.2.dmg" length="33810990" type="application/octet-stream" sparkle:edSignature="J20Xp3RKZf9IPN8XHbImHFmzQ4DXATqvGoRW6iKLVMPSpyyY2vHKhbguPC7M/j7o4/Qvd8LZgUMZVXELG9DoBg=="></enclosure>
+    </item>
+    <item>
       <title>1.80.1</title>
       <pubDate>Sat, 19 Dec 2026 16:04:42 GMT</pubDate>
       <sparkle:version>433</sparkle:version>
@@ -938,6 +950,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: K0XLM/6umn3lfO/MdivKTzajT9eBpVgahhyy9tBtjua/+QkQf0gEcQgHqUxE3dEQYb6aSMTFOfrYAB3y2LjaCA==
-length: 125569
+edSignature: +yVQq6Nsl8d/NU8FENXSxTAN5AGPY8TibrnSLvVzMYKboxSI9exM1gbLzGhPGJUxzf9kGjNcWv+fnIislNBMAg==
+length: 127507
 -->
