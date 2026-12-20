@@ -7,6 +7,18 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Updates for ScreenTale</description>
     <language>en</language>
     <item>
+      <title>1.86.0</title>
+      <pubDate>Sun, 20 Dec 2026 15:22:34 GMT</pubDate>
+      <sparkle:version>445</sparkle:version>
+      <sparkle:shortVersionString>1.86.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <link>https://github.com/thienanblog/screentale-releases/releases/tag/v1.86.0</link>
+      <description>&lt;p&gt;ScreenTale 1.86.0 adds more annotation presets, lets you delete, copy, paste and duplicate annotations straight from the Preview, and makes tooltips steadier.&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;Annotations now offer more ready-made looks. Shapes adds Bold Arrow, Circle Highlight, Green Marker, Box Spotlight, Soft Spotlight, Arrow + Highlight and Arrow + Note. Text adds Yellow Note, Alert Pill, Done Pill, Caption, Big Title and Step + Arrow. Each card shows the preset on a sample screen, and the galleries show eight cards before they scroll, like Cursor and Background.&lt;/li&gt;&lt;li&gt;Privacy keeps two presets, Solid Cover and Blur. Drag the region and its corners in the Preview to fit what you need to hide.&lt;/li&gt;&lt;li&gt;Click an annotation in the paused Preview, then press Delete to remove it, Command-C and Command-V to copy and paste it, or Command-D to duplicate it. On Windows, use Ctrl.&lt;/li&gt;&lt;li&gt;A copy that would land exactly on top of an annotation shown at the same time now moves slightly down and to the right, so you can see it and drag it into place. A copy pasted at another time keeps the original position.&lt;/li&gt;&lt;li&gt;Tooltips in the Editor and Settings appear after a short pause instead of on every passing hover, disappear as soon as the pointer leaves, and no longer shift or rewrap while long text is shown.&lt;/li&gt;&lt;/ul&gt;
+</description>
+      <enclosure url="https://github.com/thienanblog/screentale-releases/releases/download/v1.86.0/ScreenTale-1.86.0.dmg" length="43776443" type="application/octet-stream" sparkle:edSignature="QSE0ha85wlQImK3DkX3k6fBBpygNifpvYJR1Kz4aRktHbzP5UrmWPF/AphYD/0Y/kQvi4kWbrApD1sPbluv1CQ=="></enclosure>
+    </item>
+    <item>
       <title>1.84.2</title>
       <pubDate>Sun, 20 Dec 2026 13:43:17 GMT</pubDate>
       <sparkle:version>442</sparkle:version>
@@ -974,6 +986,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: dW8f6um22J0/upEEAlA0rfmZ6ksiyDrssuuW318QCT2rFaVNXmFn0oX3toEhuCA1DKnCu/2CmJZlT3nnrWI+Dw==
-length: 131246
+edSignature: Bxk6ALcBItmrMWecdBtehvKybqUCXaMTPJ93v43mTXP48A0U6U9ccarvJ+X4ayHUMIP23NhQQ2DdQof8RuP4BQ==
+length: 133356
 -->
