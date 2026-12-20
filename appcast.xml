@@ -7,6 +7,18 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Updates for ScreenTale</description>
     <language>en</language>
     <item>
+      <title>1.84.2</title>
+      <pubDate>Sun, 20 Dec 2026 13:43:17 GMT</pubDate>
+      <sparkle:version>442</sparkle:version>
+      <sparkle:shortVersionString>1.84.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <link>https://github.com/thienanblog/screentale-releases/releases/tag/v1.84.2</link>
+      <description>&lt;p&gt;ScreenTale 1.84.2 lets you play a clip while you crop it and gives the Editor and Settings a cleaner, more consistent look.&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;The Crop window now plays the clip. Use Play/Pause, Space, frame step, scrubbing and a speed from 0.25× to 4× to judge the crop while the picture moves.&lt;/li&gt;&lt;li&gt;In Crop, Magnet can be switched off so the box no longer snaps to edges and the centre; holding Command does the opposite for one drag. The settings now sit in tabs under the preview, so the frame uses the full width of the window.&lt;/li&gt;&lt;li&gt;Explanations and how-to notes across the Editor&amp;#x27;s settings panels now sit behind an info icon beside the title or label, so the controls stay close together. Reset and Delete are icon buttons with a tooltip.&lt;/li&gt;&lt;li&gt;In the Audio settings, every card now uses the full width, and All Audio has a highlighted border so it is clear that it applies to the whole project.&lt;/li&gt;&lt;li&gt;Settings now uses the same switches, menus and buttons as the rest of the app. Its search field shows a single focus ring and a clearer magnifier icon, and the Library search matches it.&lt;/li&gt;&lt;li&gt;In Vietnamese, the Countdown and Pre-roll choices are written as &amp;quot;1 s&amp;quot; … &amp;quot;5 s&amp;quot; so they are no longer cut off.&lt;/li&gt;&lt;/ul&gt;
+</description>
+      <enclosure url="https://github.com/thienanblog/screentale-releases/releases/download/v1.84.2/ScreenTale-1.84.2.dmg" length="43768165" type="application/octet-stream" sparkle:edSignature="v2vFr+VzlrjNgZeP6VW8Uum0N7yyKB1CgmtZHXODawKsp2KvVy/VaBspckx/JHDVoAAw4zjajWuW1TOrWcjyCw=="></enclosure>
+    </item>
+    <item>
       <title>1.82.0</title>
       <pubDate>Sun, 20 Dec 2026 09:40:22 GMT</pubDate>
       <sparkle:version>438</sparkle:version>
@@ -962,6 +974,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 4SwvhaOWEcojNZEtpmgrdsq5WgxAKEmbAa7RA7nb9zYf/XsY1jCbfSFlbvdvy9KlJ/bw/7IoCIbRl2/SlsvLAQ==
-length: 129157
+edSignature: dW8f6um22J0/upEEAlA0rfmZ6ksiyDrssuuW318QCT2rFaVNXmFn0oX3toEhuCA1DKnCu/2CmJZlT3nnrWI+Dw==
+length: 131246
 -->
