@@ -7,6 +7,18 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Updates for ScreenTale</description>
     <language>en</language>
     <item>
+      <title>1.88.1</title>
+      <pubDate>Tue, 22 Dec 2026 16:29:51 GMT</pubDate>
+      <sparkle:version>451</sparkle:version>
+      <sparkle:shortVersionString>1.88.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <link>https://github.com/thienanblog/screentale-releases/releases/tag/v1.88.1</link>
+      <description>&lt;p&gt;ScreenTale 1.88.1 lets you edit with the keys you already know from CapCut, Premiere Pro or Final Cut Pro, adds more timeline shortcuts, and makes the recording bar quicker to use.&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;Choose your editor&amp;#x27;s keys in Settings &amp;gt; Shortcuts: CapCut (the default), Premiere Pro or Final Cut Pro. New users are asked once in Welcome. Keys you changed yourself are kept, and Reset to Preset brings back the whole set.&lt;/li&gt;&lt;li&gt;New timeline shortcuts: jump 10 frames, go to the previous or next cut, go to the start or end, fit the timeline to the window, and turn the magnet on or off. You can change each of them.&lt;/li&gt;&lt;li&gt;Zoom the timeline in with Command-= without holding Shift. On Windows, use Ctrl. The zoom keys and buttons now keep the playhead in view.&lt;/li&gt;&lt;li&gt;After Split and Delete Left, the playhead moves to the cut, so you stay on the frame you chose and playback continues from there.&lt;/li&gt;&lt;li&gt;Shortcuts keep working after you click a button in the Editor, and menus and tooltips show the current key.&lt;/li&gt;&lt;li&gt;The recording bar has a Take Screenshot button next to Record. The source menu groups Displays, Windows and Apps, and choosing a window or app takes one click.&lt;/li&gt;&lt;li&gt;Narrow area is no longer in the recording bar. Use Draw Area instead: its frame snaps to the screen edges, the menu bar and the Dock.&lt;/li&gt;&lt;li&gt;On/off options across the app are now switches.&lt;/li&gt;&lt;li&gt;Fixed: on a Mac, clicking a shortcut in Settings did not let you record a new key.&lt;/li&gt;&lt;/ul&gt;
+</description>
+      <enclosure url="https://github.com/thienanblog/screentale-releases/releases/download/v1.88.1/ScreenTale-1.88.1.dmg" length="43796338" type="application/octet-stream" sparkle:edSignature="S/+IFncFB9Zw9CMqUwcbjTUXDryA/ECI6JrGnZ4/iVVw6/bX5INo1abz4z7hCi9XMdZbefZ33t9o/aLAU7xnDg=="></enclosure>
+    </item>
+    <item>
       <title>1.86.0</title>
       <pubDate>Sun, 20 Dec 2026 15:22:34 GMT</pubDate>
       <sparkle:version>445</sparkle:version>
@@ -986,6 +998,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: Bxk6ALcBItmrMWecdBtehvKybqUCXaMTPJ93v43mTXP48A0U6U9ccarvJ+X4ayHUMIP23NhQQ2DdQof8RuP4BQ==
-length: 133356
+edSignature: 2TFXFSUHn5aVuV6BvaoJUpLUjyyKpD8PJ3vgV9ZBhiBH3ooeamZ/XtCGOn3ntfMq0USu/EgicXXTt0x4FDQ9Cg==
+length: 135701
 -->
